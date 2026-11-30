@@ -3,8 +3,7 @@ title: "戻るボタンの乗っ取りを疑うとき、pushStateの記録と戻
 emoji: "🔙"
 type: "tech"
 topics: ["javascript", "seo", "playwright", "spa", "googlesearch"]
-published: false
-publish_date: 2026-11-30
+published: true
 ---
 
 広告や計測タグを載せたサイトの運用担当者と、ページ全体を読み直さずに画面を切り替える SPA（Single Page Application）の開発者に向けた記事です。結論から言うと、`pushState`（ブラウザの履歴に項目を追加するメソッド）が記録されたら、何をきっかけに履歴が増え、戻るとどこへ着いたかをセットで見ます。
