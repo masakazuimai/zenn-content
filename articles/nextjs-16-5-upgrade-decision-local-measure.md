@@ -3,8 +3,7 @@ title: "Next.js 16.5に上げるかの判断｜公式の4.2倍と手元の約2�
 emoji: "🧭"
 type: "tech"
 topics: ["nextjs", "turbopack", "react", "frontend", "npm"]
-published: false
-publish_date: 2026-12-06
+published: true
 ---
 
 Next.js 16.4.6 から 16.5 への更新を検討している、App Router（ファイル構成でページや API の経路を定義する仕組み）のアプリを運用する方に向けた記事です。結論は、更新前後のビルドを同じ条件で測り、画像は応答の形式とバイト数まで比べて判断する、です。
