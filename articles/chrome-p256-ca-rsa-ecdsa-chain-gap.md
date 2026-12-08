@@ -3,8 +3,7 @@ title: "ChromeのP-256 CA不信任に備える｜RSAとECDSAの2枚持ちで見�
 emoji: "🔐"
 type: "tech"
 topics: ["chrome", "tls", "openssl", "security", "https"]
-published: false
-publish_date: 2026-12-08
+published: true
 ---
 
 HTTPS サイトを運用し、Chrome の方針変更に向けてどの証明書を調べるか決めたい方に向けた記事です。RSA と ECDSA（どちらも公開鍵署名に使う方式）の証明書を併用するサイトでは、RSA 側だけを見ると、ECDSA 側の中間 CA の鍵を見落とします。中間 CA は、信頼の起点とサイトの証明書をつなぐ認証局です。そこで、接続条件を変えて、検証に使われた CA（証明書を発行する認証局）の公開鍵を調べます。手元の検証経路は Chrome が組む経路と異なる場合があります。
